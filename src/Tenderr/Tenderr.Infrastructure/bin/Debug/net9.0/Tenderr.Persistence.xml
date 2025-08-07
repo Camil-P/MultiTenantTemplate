@@ -1,0 +1,87 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Tenderr.Persistence</name>
+    </assembly>
+    <members>
+        <member name="T:Tenderr.Persistence.Migrations.Add_User_Org_With_Config">
+            <inheritdoc />
+        </member>
+        <member name="M:Tenderr.Persistence.Migrations.Add_User_Org_With_Config.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:Tenderr.Persistence.Migrations.Add_User_Org_With_Config.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:Tenderr.Persistence.Migrations.Add_User_Org_With_Config.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:Tenderr.Persistence.Migrations.Added_RefreshTokens">
+            <inheritdoc />
+        </member>
+        <member name="M:Tenderr.Persistence.Migrations.Added_RefreshTokens.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:Tenderr.Persistence.Migrations.Added_RefreshTokens.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:Tenderr.Persistence.Migrations.Added_RefreshTokens.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:Tenderr.Persistence.Migrations.AddGoogleIdToUser">
+            <inheritdoc />
+        </member>
+        <member name="M:Tenderr.Persistence.Migrations.AddGoogleIdToUser.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:Tenderr.Persistence.Migrations.AddGoogleIdToUser.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:Tenderr.Persistence.Migrations.AddGoogleIdToUser.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:Tenderr.Persistence.Migrations.emailVerificationTable">
+            <inheritdoc />
+        </member>
+        <member name="M:Tenderr.Persistence.Migrations.emailVerificationTable.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:Tenderr.Persistence.Migrations.emailVerificationTable.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:Tenderr.Persistence.Migrations.emailVerificationTable.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:Tenderr.Persistence.Migrations.resetPasswordTokenTable">
+            <inheritdoc />
+        </member>
+        <member name="M:Tenderr.Persistence.Migrations.resetPasswordTokenTable.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:Tenderr.Persistence.Migrations.resetPasswordTokenTable.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:Tenderr.Persistence.Migrations.resetPasswordTokenTable.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:Tenderr.Persistence.Migrations.nullablePhoneNumber">
+            <inheritdoc />
+        </member>
+        <member name="M:Tenderr.Persistence.Migrations.nullablePhoneNumber.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:Tenderr.Persistence.Migrations.nullablePhoneNumber.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:Tenderr.Persistence.Migrations.nullablePhoneNumber.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:Tenderr.Persistence.TenderrDbContextFactory">
+            <summary>
+            Provides a design-time factory for creating instances of TenderrDbContext.
+            This is necessary for Entity Framework Core migration commands (e.g., Add-Migration, Update-Database)
+            to be able to create a DbContext instance the application's runtime.
+            </summary>
+        </member>
+    </members>
+</doc>

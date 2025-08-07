@@ -1,0 +1,20 @@
+@Api_HostAddress = http://localhost:5248/api/auth
+
+POST {{Api_HostAddress}}/register
+Accept: application/json
+Content-Type: application/json
+
+{
+  "email": "user@example.com",
+  "password": "Test123!",
+  "confirmpassword": "Test123!",
+  "firstname": "John",
+  "lastname": "Doe"
+}
+
+###
+
+POST {{Api_HostAddress}}/test-auth?to=TESTVAR
+Accept: application/json
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9uYW1laWRlbnRpZmllciI6IjAxOTdjYzVjLTAwNzYtNzllNC1iOWQ5LWY1NWMzZjNhNDY3ZiIsImh0dHA6Ly9zY2hlbWFzLnhtbHNvYXAub3JnL3dzLzIwMDUvMDUvaWRlbnRpdHkvY2xhaW1zL2VtYWlsYWRkcmVzcyI6ImNwbG9qb3ZpY0BnbWFpbC5jb20iLCJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9uYW1lIjoiQ2FtaWwiLCJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9zdXJuYW1lIjoiUGxvam92aWMiLCJleHAiOjE3NTE2NDQ2NDksImlzcyI6IlRlbmRlcnIiLCJhdWQiOiJUZW5kZXJyIn0.OYHww-8jGWU_4trixO7lwciy5q32ZPsU0nxysBw2OO0

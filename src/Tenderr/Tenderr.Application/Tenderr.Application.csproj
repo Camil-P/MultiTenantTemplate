@@ -1,0 +1,14 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <PackageReference Include="FluentValidation" />
+    <PackageReference Include="FluentValidation.DependencyInjectionExtensions" />
+    <PackageReference Include="MediatR" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="../Tenderr.Domain/Tenderr.Domain.csproj" />
+    <ProjectReference Include="..\Tenderr.Contracts\Tenderr.Contracts.csproj" />
+  </ItemGroup>
+
+</Project>

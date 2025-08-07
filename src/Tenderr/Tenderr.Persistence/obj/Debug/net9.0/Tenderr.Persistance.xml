@@ -1,0 +1,39 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Tenderr.Persistance</name>
+    </assembly>
+    <members>
+        <member name="T:Tenderr.Persistance.Migrations.Added_User_Model">
+            <inheritdoc />
+        </member>
+        <member name="M:Tenderr.Persistance.Migrations.Added_User_Model.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:Tenderr.Persistance.Migrations.Added_User_Model.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:Tenderr.Persistance.Migrations.Added_User_Model.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:Tenderr.Persistance.Migrations.Added_Org_And_Account">
+            <inheritdoc />
+        </member>
+        <member name="M:Tenderr.Persistance.Migrations.Added_Org_And_Account.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:Tenderr.Persistance.Migrations.Added_Org_And_Account.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:Tenderr.Persistance.Migrations.Added_Org_And_Account.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:Tenderr.Persistance.TenderrDbContextFactory">
+            <summary>
+            Provides a design-time factory for creating instances of TenderrDbContext.
+            This is necessary for Entity Framework Core migration commands (e.g., Add-Migration, Update-Database)
+            to be able to create a DbContext instance outside of the application's runtime.
+            </summary>
+        </member>
+    </members>
+</doc>

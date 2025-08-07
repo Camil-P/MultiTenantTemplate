@@ -1,0 +1,14 @@
+/Users/cplojovic/Documents/repos/TenderrBackend/src/Tenderr/Tenderr.Contracts/bin/Debug/net9.0/Tenderr.Contracts.deps.json
+/Users/cplojovic/Documents/repos/TenderrBackend/src/Tenderr/Tenderr.Contracts/bin/Debug/net9.0/Tenderr.Contracts.dll
+/Users/cplojovic/Documents/repos/TenderrBackend/src/Tenderr/Tenderr.Contracts/bin/Debug/net9.0/Tenderr.Contracts.pdb
+/Users/cplojovic/Documents/repos/TenderrBackend/src/Tenderr/Tenderr.Contracts/bin/Debug/net9.0/Tenderr.Contracts.xml
+/Users/cplojovic/Documents/repos/TenderrBackend/src/Tenderr/Tenderr.Contracts/obj/Debug/net9.0/Tenderr.Contracts.GeneratedMSBuildEditorConfig.editorconfig
+/Users/cplojovic/Documents/repos/TenderrBackend/src/Tenderr/Tenderr.Contracts/obj/Debug/net9.0/Tenderr.Contracts.AssemblyInfoInputs.cache
+/Users/cplojovic/Documents/repos/TenderrBackend/src/Tenderr/Tenderr.Contracts/obj/Debug/net9.0/Tenderr.Contracts.AssemblyInfo.cs
+/Users/cplojovic/Documents/repos/TenderrBackend/src/Tenderr/Tenderr.Contracts/obj/Debug/net9.0/Tenderr.Contracts.csproj.CoreCompileInputs.cache
+/Users/cplojovic/Documents/repos/TenderrBackend/src/Tenderr/Tenderr.Contracts/obj/Debug/net9.0/Tenderr.Contracts.sourcelink.json
+/Users/cplojovic/Documents/repos/TenderrBackend/src/Tenderr/Tenderr.Contracts/obj/Debug/net9.0/Tenderr.Contracts.dll
+/Users/cplojovic/Documents/repos/TenderrBackend/src/Tenderr/Tenderr.Contracts/obj/Debug/net9.0/refint/Tenderr.Contracts.dll
+/Users/cplojovic/Documents/repos/TenderrBackend/src/Tenderr/Tenderr.Contracts/obj/Debug/net9.0/Tenderr.Contracts.xml
+/Users/cplojovic/Documents/repos/TenderrBackend/src/Tenderr/Tenderr.Contracts/obj/Debug/net9.0/Tenderr.Contracts.pdb
+/Users/cplojovic/Documents/repos/TenderrBackend/src/Tenderr/Tenderr.Contracts/obj/Debug/net9.0/ref/Tenderr.Contracts.dll
